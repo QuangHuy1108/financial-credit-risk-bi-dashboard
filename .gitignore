@@ -1,0 +1,11 @@
+# Windows temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Office temporary files
+~$*
+
+# Power BI temporary files
+*.tmp
+*.log
